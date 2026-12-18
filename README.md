@@ -23,12 +23,12 @@ Software Engineer · Computer Science @ [Adam Mickiewicz University](https://amu
 
 | Project / Event | Result | Links |
 | :--- | :--- | :--- |
-| **NASA-ACEs** <br> *NASA Space Apps 2026* | **5th Place** · AI wildfire spread & grid risk simulator (with CERN & TU Delft) | [GitHub](https://github.com/NASA-ACEs/public-submission) |
+| **NASA-ACEs** <br> *NASA Space Apps 2026* | **5th Place** · AI wildfire spread & grid risk simulator (with CERN & TU Delft) | [Live Demo](https://frontend-production-873d5e10.up.railway.app/) · [API Docs](https://backend-production-27695356.up.railway.app/docs) · [GitHub](https://github.com/NASA-ACEs/public-submission) |
 | **AMPPZ 2025** <br> *Polish Collegiate Programming Contest* | **#1 UAM · Top 2 in Poznań** · 40th in Poland (4 problems solved, `01:37:53`) | [Ranking](https://ranking.amppz.edu.pl/amppz2025/) · [Post](https://www.facebook.com/amppz.contest/posts/w%C5%9Br%C3%B3d-uczestnik%C3%B3w-amppz-2025-nie-zabrak%C5%82o-reprezentacji-uam-zesp%C3%B3%C5%82-uam-0x5f3759d/1296574729323327/) |
 | **HelpME** <br> *HackYeah 2026* | **7.2 / 10** · Offline Bluetooth emergency rescue locator (with Visa & Cloudfide) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/) |
 
 <p align="center">
-  <a href="https://github.com/NASA-ACEs/public-submission">
+  <a href="https://frontend-production-873d5e10.up.railway.app/">
     <img src="./assets/nasa-wildfire.jpg" alt="NASA-ACEs 3D wildfire spread and transmission-line risk simulation over NASA NISAR L-band fuel state" width="84%" />
   </a>
 </p>
